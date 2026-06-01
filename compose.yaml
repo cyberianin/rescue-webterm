@@ -1,0 +1,22 @@
+services:
+  webterm:
+    build: .
+    container_name: rescue_webterm
+    restart: unless-stopped
+    privileged: true
+    pid: host
+    network_mode: host
+    env_file:
+      - .env
+    volumes:
+      - /:/host_root
+      - /var/run/docker.sock:/var/run/docker.sock
+
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    container_name: rescue_webterm_tunnel
+    restart: unless-stopped
+    network_mode: host
+    command: tunnel --no-autoupdate --url http://127.0.0.1:${TTYD_PORT:-7681}
+    depends_on:
+      - webterm
