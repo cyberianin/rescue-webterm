@@ -3,7 +3,7 @@
 Repository:
 
 ```bash
-git@github.com:Dennitsa0-0/rescue-webterm.git
+git@github.com:cyberianin0-0/rescue-webterm.git
 ```
 
 Rescue Web Terminal is a Docker-based browser terminal for emergency server access and maintenance.
@@ -74,14 +74,14 @@ docker compose version
 Clone the repository:
 
 ```bash
-git clone git@github.com:Dennitsa0-0/rescue-webterm.git
+git clone git@github.com:cyberianin0-0/rescue-webterm.git
 cd rescue-webterm
 ```
 
 Or clone with HTTPS:
 
 ```bash
-git clone https://github.com/Dennitsa0-0/rescue-webterm.git
+git clone https://github.com/cyberianin0-0/rescue-webterm.git
 cd rescue-webterm
 ```
 
