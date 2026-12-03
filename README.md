@@ -1,9 +1,13 @@
 # Rescue Web Terminal
 
+The Docker image uses Ubuntu **22.04** and `ttyd` **1.7.7** (`Dockerfile`). The `cloudflared` Compose service uses the unpinned `latest` tag.
+
+Maintainer: [cyberianin](https://github.com/cyberianin).
+
 Repository:
 
 ```bash
-git@github.com:cyberianin0-0/rescue-webterm.git
+git@github.com:cyberianin/rescue-webterm.git
 ```
 
 Rescue Web Terminal is a Docker-based browser terminal for emergency server access and maintenance.
@@ -74,14 +78,14 @@ docker compose version
 Clone the repository:
 
 ```bash
-git clone git@github.com:cyberianin0-0/rescue-webterm.git
+git clone git@github.com:cyberianin/rescue-webterm.git
 cd rescue-webterm
 ```
 
 Or clone with HTTPS:
 
 ```bash
-git clone https://github.com/cyberianin0-0/rescue-webterm.git
+git clone https://github.com/cyberianin/rescue-webterm.git
 cd rescue-webterm
 ```
 
